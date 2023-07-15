@@ -1,1 +1,0 @@
-![Linux Command](https://www.digitalocean.com/community/tutorials/linux-commands)
